@@ -1,13 +1,55 @@
 {
   "name": "Absensi RAR",
   "short_name": "Absensi RAR",
+  "id": "/",
   "start_url": ".",
   "scope": ".",
   "display": "standalone",
+  "orientation": "portrait",
+  "lang": "id",
+  "description": "Peluncur dua formulir kerja PT. RAR: Inspeksi Kendaraan (Daily Pre Use Inspection) dan Daily Check Up (DCU).",
   "background_color": "#0f172a",
   "theme_color": "#0f172a",
+  "categories": [
+    "business",
+    "productivity"
+  ],
   "icons": [
-    {"src": "icon-192.png", "sizes": "192x192", "type": "image/png"},
-    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png"}
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512-maskable.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "screenshot-1.png",
+      "sizes": "1080x1920",
+      "type": "image/png",
+      "form_factor": "narrow"
+    },
+    {
+      "src": "screenshot-2.png",
+      "sizes": "1080x1920",
+      "type": "image/png",
+      "form_factor": "narrow"
+    },
+    {
+      "src": "screenshot-3.png",
+      "sizes": "1080x1920",
+      "type": "image/png",
+      "form_factor": "narrow"
+    }
   ]
 }
